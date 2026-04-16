@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.app-shell {
+	min-height: 100vh;
+	padding: 48px 20px 64px;
+	background:
+		radial-gradient(circle at top left, rgba(255, 183, 77, 0.22), transparent 30%),
+		radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 28%),
+		linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+	color: #0f172a;
+	font-family: 'Inter', sans-serif;
+}
+
+.hero {
+	max-width: 980px;
+	margin: 0 auto 28px;
+	padding: 28px 28px 22px;
+	border: 1px solid rgba(148, 163, 184, 0.24);
+	border-radius: 24px;
+	background: rgba(255, 255, 255, 0.72);
+	backdrop-filter: blur(14px);
+	box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+.eyebrow {
+	margin: 0 0 10px;
+	color: #2563eb;
+	font-size: 0.78rem;
+	font-weight: 800;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.hero h1 {
+	margin: 0;
+	font-size: clamp(2rem, 4vw, 3.4rem);
+	line-height: 1.05;
+}
+
+.hero-text {
+	max-width: 720px;
+	margin: 14px 0 0;
+	color: #475569;
+	font-size: 1.02rem;
+	line-height: 1.65;
+}
+
+.hero-text strong {
+	color: #0f172a;
+}
+
+.users-section {
+	max-width: 980px;
+	margin: 0 auto;
+}
+
+.users-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 18px;
+}
+
+.user-card {
+	display: flex;
+	gap: 16px;
+	align-items: flex-start;
+	padding: 18px;
+	border-radius: 20px;
+	background: rgba(255, 255, 255, 0.84);
+	border: 1px solid rgba(148, 163, 184, 0.2);
+	box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.user-card h3 {
+	margin: 0 0 6px;
+	font-size: 1.05rem;
+}
+
+.user-card p {
+	margin: 0 0 8px;
+	color: #475569;
+}
+
+.user-card span {
+	display: inline-block;
+	color: #2563eb;
+	font-size: 0.9rem;
+	font-weight: 600;
+}
+
+.user-avatar {
+	display: grid;
+	place-items: center;
+	flex: 0 0 52px;
+	width: 52px;
+	height: 52px;
+	border-radius: 16px;
+	background: linear-gradient(135deg, #2563eb, #06b6d4);
+	color: #fff;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+}
+
+@media (max-width: 640px) {
+	.app-shell {
+		padding-inline: 14px;
+	}
+
+	.hero {
+		padding: 22px 18px 18px;
+	}
+
+	.user-card {
+		padding: 16px;
+	}
+}
